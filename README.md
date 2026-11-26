@@ -30,6 +30,8 @@ Open to freelance projects and contract work. Send me a short description of how
 [![](https://img.shields.io/badge/Email-kirill%40kirilllawson.com-555555?style=for-the-badge)](mailto:kirill@kirilllawson.com)
 [![](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/kurilkall)
 
+---
+
 <h1 align="center" style="font-size: 4em;">🚀 MY PROJECTS</h1>
 
 ---
